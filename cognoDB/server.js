@@ -13,7 +13,9 @@ app.use(
     origin: [
       "http://localhost:5173",
       "http://localhost:5174",
-      "https://your-vercel-app.vercel.app"
+     
+karthik-murex.vercel.app
++1
     ],
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true,
